@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR1j0058/v1
+canonical_location: https://kanripo.org/bkk/KR1j0058/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 切韻指掌圖
+  date: '2015-09-11 23:42:49.824402'
+  source:
+    repository: kanripo
+    path: KR1j0058
+  base_edition: SBCK
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: SBCK
+  label: 【四部叢刊】
+assets:
+  parts:
+  - {seq: 1, filename: KR1j0058_001.yaml, hash: 'sha256:b5ebc670a82f3b4ee378750d29daf3b7f8cdfbf2800dd0a703f65a2f67f24962'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR1j0058_001.markers.yaml, hash: 'sha256:3b6082a4aa3e6f9ddf382f13d89e689e4f930a9708930b56a1d873fe053633a3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR1j0058_SBCK_001-1a
+    span:
+    - body
+    - 0
+    - 2337
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:81db53f5cd8a84be2514db6a2e668e69d51920bed4d7a66dd691a6bd698c0142
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
