@@ -20,9 +20,9 @@ editions:
   label: 【四部叢刊】
 assets:
   parts:
-  - {seq: 1, filename: KR1j0058_001.yaml, hash: 'sha256:b5ebc670a82f3b4ee378750d29daf3b7f8cdfbf2800dd0a703f65a2f67f24962'}
+  - {seq: 1, filename: KR1j0058_001.yaml, hash: 'sha256:22b7686fcd71848008ee41daf1d9fc7fc1c9a80a07627ad825e7ed2b90f5215c'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1j0058_001.markers.yaml, hash: 'sha256:3b6082a4aa3e6f9ddf382f13d89e689e4f930a9708930b56a1d873fe053633a3'}
+  - {seq: 1, role: markers, filename: assets/KR1j0058_001.markers.yaml, hash: 'sha256:1e0edb3c169b802b81dc86cf743143b8af86e3d06a87b01ac574776d6eda2c07'}
 table_of_contents:
 - ref:
     seq: 1
@@ -34,7 +34,4 @@ table_of_contents:
   label: juan 001
   type: section
   level: 1
-hash: sha256:81db53f5cd8a84be2514db6a2e668e69d51920bed4d7a66dd691a6bd698c0142
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:48484aeb271dff1eaa894e2fdc5da7def1a52817864d076ca9521b8226e06246
