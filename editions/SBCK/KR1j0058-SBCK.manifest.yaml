@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 1, filename: KR1j0058_001-SBCK.yaml, hash: 'sha256:b5508e91b2d613ecfcdf69a572c459417b4d819171809638595ad5c949d1823d'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1j0058_001-SBCK.markers.yaml, hash: 'sha256:93e8ab0d98f26d17e8904f66cc86174e57a82dae1cc6e957f566fc5bd4bc3d3e'}
+  - {seq: 1, role: markers, filename: assets/KR1j0058_001-SBCK.markers.yaml, hash: 'sha256:6c4b0dac536524919ba0ba2ab40fd73f378f962f5ee7539f7cda300c51e69159'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,4 @@ table_of_contents:
   label: juan 001
   type: section
   level: 1
-hash: sha256:99701bb7f5e1356c9d79dd0415ead960b0d53552d89cdc79e6b036973642591b
+hash: sha256:9c97c7f0ccb9747ca8b92b44d2300de6b746f94e26df14ca8a3479fb9c496b3a
